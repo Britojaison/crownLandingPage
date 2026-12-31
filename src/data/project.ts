@@ -76,7 +76,7 @@ export const PROJECT_DATA = {
     startingPrice: "₹89 lakhs*",
     startingRate: "Starting at ₹6,999/sq. ft.",
     offerBadge: "Save up to ₹6.4 lakhs*",
-    image: "/images/campaign/Hero-image-clean.jpg",
+    image: "/images/campaign/banner crown webiste (2).png",
     imageAlt:
       "Cinco Crown campaign visual showing a resident with a golden chess piece beside the architectural model",
   },
